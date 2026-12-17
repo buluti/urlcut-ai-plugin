@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "urlcut": {
+      "type": "http",
+      "url": "https://urlcut.ai/mcp"
+    }
+  }
+}
