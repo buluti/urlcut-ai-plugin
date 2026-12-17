@@ -27,7 +27,7 @@ a skill skips a step when its tool isn't there.
 
 The skills are text and send nothing themselves. Claude sends your requests to `https://urlcut.ai/mcp` under your
 URLcut.ai sign-in: the links, pages and questions you ask about. Each action counts as one API request from your
-plan's monthly allowance. Claude can't delete links or change your password, billing or account settings. You can
+plan's monthly allowance; creating several links at once counts one request per link. Claude can't delete links or change your password, billing or account settings. You can
 disconnect at any time under Connected apps in your URLcut.ai account. Privacy policy:
 https://urlcut.ai/shortener/privacy
 
