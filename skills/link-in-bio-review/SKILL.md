@@ -18,6 +18,8 @@ short link.
 1. `get_performance_report` with `groupBy` `source` and `days` 30 (or 7 or 90 if the person asked): how many human
    clicks came through link-in-bio pages, next to short links and QR code scans. It covers the whole account, so say
    "through your link-in-bio pages" if the person has more than one.
+   The page row is named "Link-in-bio page buttons". If it is missing, no clicks came through a page in that
+   window: say so plainly, then go on with the buttons' own numbers.
 2. `get_link_analytics` for each button's link, same window. Each call is one API request: with more than 8 buttons,
    say how many requests it takes and ask before you go on.
 
