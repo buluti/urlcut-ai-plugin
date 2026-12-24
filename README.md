@@ -18,7 +18,7 @@ https://urlcut.ai/shortener/ai-tools
 | [link-in-bio-refresh](skills/link-in-bio-refresh/SKILL.md) | "Put my new video at the top of my bio page." |
 | [link-in-bio-review](skills/link-in-bio-review/SKILL.md) | "How is my link-in-bio page doing?" |
 | [campaign-launch](skills/campaign-launch/SKILL.md) | "We launch the spring sale on Instagram, the newsletter and a flyer." |
-| [google-review-links](skills/google-review-links/SKILL.md) | "We want Google reviews for our two clinics: cards on the desk and a plate in the hallway." |
+| [google-review-links](skills/google-review-links/SKILL.md) | "We want Google reviews for our two clinics, cards on the desk and a plate in the hallway." |
 
 Nothing goes live from the chat on its own: a new link-in-bio page is a draft and page changes are suggestions you
 apply on URLcut.ai. Some steps use tools that depend on your plan or are still being switched on (your own domains, print choices
